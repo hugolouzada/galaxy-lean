@@ -1,6 +1,11 @@
 {
-  "background": ["Nat", "Int", "Rat", "Real", "Complex"],
+  "background": [
+    "Nat", "Int", "Rat", "Real", "Complex",
+    "Iff", "Iff.*", "And", "And.*", "Or", "Or.*", "Not", "Not.*", "Eq", "Eq.*",
+    "False", "False.*", "True", "True.*", "Exists", "Exists.*",
+    "rfl", "absurd", "id", "mt", "congrArg", "congr_arg"
+  ],
   "theorems": [
-    {"id": "infinite-primes", "theorem": "Nat.exists_infinite_primes", "open": []}
+    {"id": "infinite-primes", "theorem": "Nat.exists_infinite_primes", "levels": 1, "open": []}
   ]
 }

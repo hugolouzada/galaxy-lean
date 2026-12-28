@@ -3,10 +3,30 @@
   "mathlib": "v4.37.1",
   "lean": "v4.37.1",
   "nodes": {
-    "Iff.mpr": {
-      "kind": "field",
-      "module": "Init.Core",
-      "fingerprint": "7430501adffe",
+    "Dvd.dvd.trans": {
+      "kind": "theorem",
+      "module": "Mathlib.Algebra.Divisibility.Basic",
+      "fingerprint": "69cd23720116",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Irreducible": {
+      "kind": "structure",
+      "module": "Mathlib.Algebra.Group.Irreducible.Defs",
+      "fingerprint": "9c2e7aa7d37e",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Irreducible.not_dvd_one": {
+      "kind": "theorem",
+      "module": "Mathlib.Algebra.Prime.Defs",
+      "fingerprint": "e645a38a5583",
       "area": "",
       "title": "",
       "notation": "",
@@ -33,6 +53,36 @@
       "explanation": "",
       "reviewed": false
     },
+    "Nat.Prime.pos": {
+      "kind": "theorem",
+      "module": "Mathlib.Data.Nat.Prime.Defs",
+      "fingerprint": "ec5e42477993",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.add_sub_cancel_left": {
+      "kind": "theorem",
+      "module": "Init.Data.Nat.Basic",
+      "fingerprint": "08aa46e0f3b3",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.dvd_add": {
+      "kind": "theorem",
+      "module": "Init.Data.Nat.Dvd",
+      "fingerprint": "80a0cd8fee97",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
     "Nat.dvd_add_iff_right": {
       "kind": "theorem",
       "module": "Init.Data.Nat.Dvd",
@@ -53,10 +103,40 @@
       "explanation": "",
       "reviewed": false
     },
+    "Nat.dvd_mul_right": {
+      "kind": "theorem",
+      "module": "Init.Data.Nat.Dvd",
+      "fingerprint": "4e5564d857c7",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.dvd_trans": {
+      "kind": "theorem",
+      "module": "Init.Data.Nat.Dvd",
+      "fingerprint": "75f309e51cf3",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
     "Nat.exists_infinite_primes": {
       "kind": "theorem",
       "module": "Mathlib.Data.Nat.Prime.Infinite",
       "fingerprint": "5a924751186d",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.factorial_dvd_factorial": {
+      "kind": "theorem",
+      "module": "Mathlib.Data.Nat.Factorial.Basic",
+      "fingerprint": "2cb7d39df323",
       "area": "",
       "title": "",
       "notation": "",
@@ -73,6 +153,16 @@
       "explanation": "",
       "reviewed": false
     },
+    "Nat.lt_add_one": {
+      "kind": "theorem",
+      "module": "Init.Prelude",
+      "fingerprint": "762c94bfa608",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
     "Nat.minFac": {
       "kind": "def",
       "module": "Mathlib.Data.Nat.Prime.Defs",
@@ -83,10 +173,30 @@
       "explanation": "",
       "reviewed": false
     },
+    "Nat.minFacAux": {
+      "kind": "def",
+      "module": "Mathlib.Data.Nat.Prime.Defs",
+      "fingerprint": "8b4901e6b750",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
     "Nat.minFac_dvd": {
       "kind": "theorem",
       "module": "Mathlib.Data.Nat.Prime.Defs",
       "fingerprint": "0cc832475a04",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.minFac_one": {
+      "kind": "theorem",
+      "module": "Mathlib.Data.Nat.Prime.Defs",
+      "fingerprint": "3591834a2aec",
       "area": "",
       "title": "",
       "notation": "",
@@ -113,10 +223,131 @@
       "explanation": "",
       "reviewed": false
     },
+    "Nat.mul_pos": {
+      "kind": "theorem",
+      "module": "Init.Prelude",
+      "fingerprint": "8b6f604f45d2",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.mul_sub_left_distrib": {
+      "kind": "theorem",
+      "module": "Init.Data.Nat.Basic",
+      "fingerprint": "347605b1d19e",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.prime_def_lt'": {
+      "kind": "theorem",
+      "module": "Mathlib.Data.Nat.Prime.Defs",
+      "fingerprint": "441f5af2628b",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.succ": {
+      "kind": "constructor",
+      "module": "Init.Prelude",
+      "fingerprint": "c9ff0731ae0c",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.succ_le_succ": {
+      "kind": "theorem",
+      "module": "Init.Prelude",
+      "fingerprint": "fe62563c0b25",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
     "Nat.succ_lt_succ": {
       "kind": "theorem",
       "module": "Init.Data.Nat.Basic",
       "fingerprint": "ea229f4b948e",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.succ_pos": {
+      "kind": "theorem",
+      "module": "Init.Prelude",
+      "fingerprint": "420df0b65f63",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.zero_lt_one": {
+      "kind": "theorem",
+      "module": "Init.Data.Nat.Basic",
+      "fingerprint": "b43f99f19a31",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "_private.Mathlib.Data.Nat.Prime.Defs.0.Nat.minFac_has_prop": {
+      "kind": "theorem",
+      "module": "Mathlib.Data.Nat.Prime.Defs",
+      "fingerprint": "d9a1a846d600",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false,
+      "label": "Nat.minFac_has_prop"
+    },
+    "congr": {
+      "kind": "theorem",
+      "module": "Init.Prelude",
+      "fingerprint": "067303222817",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "dvd_refl": {
+      "kind": "theorem",
+      "module": "Mathlib.Algebra.Divisibility.Basic",
+      "fingerprint": "bfc21e5b9c52",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "eq_of_heq": {
+      "kind": "theorem",
+      "module": "Init.Prelude",
+      "fingerprint": "2538fb8cdbb3",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "eq_true": {
+      "kind": "theorem",
+      "module": "Init.SimpLemmas",
+      "fingerprint": "fa702faf9009",
       "area": "",
       "title": "",
       "notation": "",
@@ -133,10 +364,70 @@
       "explanation": "",
       "reviewed": false
     },
+    "le_total": {
+      "kind": "theorem",
+      "module": "Mathlib.Order.Defs.LinearOrder",
+      "fingerprint": "aac3140195e5",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "lt_irrefl": {
+      "kind": "theorem",
+      "module": "Mathlib.Order.Defs.PartialOrder",
+      "fingerprint": "524ef58ad877",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
     "ne_of_gt": {
       "kind": "theorem",
       "module": "Mathlib.Order.Defs.PartialOrder",
       "fingerprint": "04cc3ef02509",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "ne_of_lt": {
+      "kind": "theorem",
+      "module": "Mathlib.Order.Defs.PartialOrder",
+      "fingerprint": "24d284bee9f6",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "noConfusion_of_Nat": {
+      "kind": "theorem",
+      "module": "Init.Prelude",
+      "fingerprint": "a8ea9625e619",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "not_le_of_gt": {
+      "kind": "theorem",
+      "module": "Mathlib.Order.Defs.PartialOrder",
+      "fingerprint": "3a8a51ef0d01",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "of_eq_true": {
+      "kind": "theorem",
+      "module": "Init.SimpLemmas",
+      "fingerprint": "827995a05885",
       "area": "",
       "title": "",
       "notation": "",
