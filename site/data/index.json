@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "theorems": [
+    {
+      "id": "infinite-primes",
+      "theorem": "Nat.exists_infinite_primes"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "format": 1,
+  "id": "infinite-primes",
+  "theorem": "Nat.exists_infinite_primes",
+  "nodes": [
+    {
+      "name": "Iff.mpr",
+      "depth": 1,
+      "opened": false
+    },
+    {
+      "name": "Nat.Prime",
+      "depth": 1,
+      "opened": false
+    },
+    {
+      "name": "Nat.Prime.not_dvd_one",
+      "depth": 1,
+      "opened": false
+    },
+    {
+      "name": "Nat.dvd_add_iff_right",
+      "depth": 1,
+      "opened": false
+    },
+    {
+      "name": "Nat.dvd_factorial",
+      "depth": 1,
+      "opened": false
+    },
+    {
+      "name": "Nat.exists_infinite_primes",
+      "depth": 0,
+      "opened": true
+    },
+    {
+      "name": "Nat.factorial_pos",
+      "depth": 1,
+      "opened": false
+    },
+    {
+      "name": "Nat.minFac",
+      "depth": 1,
+      "opened": false
+    },
+    {
+      "name": "Nat.minFac_dvd",
+      "depth": 1,
+      "opened": false
+    },
+    {
+      "name": "Nat.minFac_pos",
+      "depth": 1,
+      "opened": false
+    },
+    {
+      "name": "Nat.minFac_prime",
+      "depth": 1,
+      "opened": false
+    },
+    {
+      "name": "Nat.succ_lt_succ",
+      "depth": 1,
+      "opened": false
+    },
+    {
+      "name": "le_of_not_ge",
+      "depth": 1,
+      "opened": false
+    },
+    {
+      "name": "ne_of_gt",
+      "depth": 1,
+      "opened": false
+    }
+  ],
+  "links": [
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Iff.mpr",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.Prime",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.Prime.not_dvd_one",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.dvd_add_iff_right",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.dvd_factorial",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.factorial_pos",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.minFac",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.minFac_dvd",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.minFac_pos",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.minFac_prime",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.succ_lt_succ",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "le_of_not_ge",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "ne_of_gt",
+      "in": "proof",
+      "via": "written"
+    }
+  ]
+}

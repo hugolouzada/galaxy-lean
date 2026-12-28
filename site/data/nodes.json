@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "mathlib": "v4.37.1",
+  "lean": "v4.37.1",
+  "nodes": {
+    "Iff.mpr": {
+      "kind": "field",
+      "module": "Init.Core",
+      "fingerprint": "7430501adffe",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.Prime": {
+      "kind": "def",
+      "module": "Mathlib.Data.Nat.Prime.Defs",
+      "fingerprint": "f26aaf0e1a6f",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.Prime.not_dvd_one": {
+      "kind": "theorem",
+      "module": "Mathlib.Data.Nat.Prime.Defs",
+      "fingerprint": "90513b1693c5",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.dvd_add_iff_right": {
+      "kind": "theorem",
+      "module": "Init.Data.Nat.Dvd",
+      "fingerprint": "7603a3da0cb8",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.dvd_factorial": {
+      "kind": "theorem",
+      "module": "Mathlib.Data.Nat.Factorial.Basic",
+      "fingerprint": "a29c4dd5779c",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.exists_infinite_primes": {
+      "kind": "theorem",
+      "module": "Mathlib.Data.Nat.Prime.Infinite",
+      "fingerprint": "5a924751186d",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.factorial_pos": {
+      "kind": "theorem",
+      "module": "Mathlib.Data.Nat.Factorial.Basic",
+      "fingerprint": "21c14199ddb4",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.minFac": {
+      "kind": "def",
+      "module": "Mathlib.Data.Nat.Prime.Defs",
+      "fingerprint": "59233795d0d8",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.minFac_dvd": {
+      "kind": "theorem",
+      "module": "Mathlib.Data.Nat.Prime.Defs",
+      "fingerprint": "0cc832475a04",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.minFac_pos": {
+      "kind": "theorem",
+      "module": "Mathlib.Data.Nat.Prime.Defs",
+      "fingerprint": "a26e96b57f66",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.minFac_prime": {
+      "kind": "theorem",
+      "module": "Mathlib.Data.Nat.Prime.Defs",
+      "fingerprint": "99efbc9d64ae",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "Nat.succ_lt_succ": {
+      "kind": "theorem",
+      "module": "Init.Data.Nat.Basic",
+      "fingerprint": "ea229f4b948e",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "le_of_not_ge": {
+      "kind": "theorem",
+      "module": "Mathlib.Order.Defs.LinearOrder",
+      "fingerprint": "fb17ecbc6863",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    },
+    "ne_of_gt": {
+      "kind": "theorem",
+      "module": "Mathlib.Order.Defs.PartialOrder",
+      "fingerprint": "04cc3ef02509",
+      "area": "",
+      "title": "",
+      "notation": "",
+      "explanation": "",
+      "reviewed": false
+    }
+  }
+}
