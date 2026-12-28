@@ -10,8 +10,18 @@ that are opened. Two sources are combined:
   includes the ones that tactics such as `simp` found and nobody wrote down.
 
 Run it with `python3 digest.py`, after `lake exe cache get`.
+
+In settings.json:
+
+- `background` lists names that are never drawn or opened. `Iff.*` stands for every name inside
+  the namespace `Iff`, but not for `Iff` itself.
+- `levels` says how far to open results: 0 opens only the theorem, 1 also opens every result
+  written directly in it, and so on. The default is 0.
+- `open` lists further results to open wherever they are reached. A module name opens everything
+  defined in that module.
 """
 import argparse
+import collections
 import hashlib
 import json
 import os
@@ -305,14 +315,26 @@ def readable(name):
 
 # ---------------------------------------------------------------- Following names
 
-def follow(library, facts, theorem, opened_names, opened_modules, background):
+class Background:
+    """The names that are never drawn. `Iff.*` stands for all names inside `Iff`."""
+
+    def __init__(self, entries):
+        self.names = {entry for entry in entries if not entry.endswith(".*")}
+        self.namespaces = tuple(entry[:-1] for entry in entries if entry.endswith(".*"))
+
+    def __contains__(self, name):
+        return name in self.names or name.startswith(self.namespaces)
+
+
+def follow(library, facts, theorem, levels, opened_names, opened_modules, background):
     """Follow written names from a theorem. Returns ({name: module}, opened, written links)."""
     modules, opened, links = {theorem: facts[theorem]["module"]}, set(), {}
-    waiting = [theorem]
+    # Names are visited in order of distance, so the first distance found is the shortest.
+    distance, waiting = {theorem: 0}, collections.deque([theorem])
     while waiting:
-        name = waiting.pop()
-        if name in opened or not (name == theorem or name in opened_names
-                                  or modules[name] in opened_modules):
+        name = waiting.popleft()
+        if not (distance[name] <= levels or name in opened_names
+                or modules[name] in opened_modules):
             continue
         opened.add(name)
         for other, (module, part) in library.module(modules[name]).written(name).items():
@@ -320,8 +342,9 @@ def follow(library, facts, theorem, opened_names, opened_modules, background):
             if other in background or module.split(".")[0] == "Lean":
                 continue
             links[name, other] = part
-            modules.setdefault(other, module)
-            waiting.append(other)
+            if other not in distance:
+                modules[other], distance[other] = module, distance[name] + 1
+                waiting.append(other)
     return modules, opened, links
 
 
@@ -371,9 +394,10 @@ def depths(theorem, links):
 
 def explore(library, facts, entry, background):
     """Follow the names for one theorem in the settings."""
-    opened_modules = {name for name in entry["open"] if library.has_module(name)}
-    opened_names = set(entry["open"]) - opened_modules
-    found = follow(library, facts, entry["theorem"], opened_names, opened_modules, background)
+    opened_modules = {name for name in entry.get("open", []) if library.has_module(name)}
+    opened_names = set(entry.get("open", [])) - opened_modules
+    found = follow(library, facts, entry["theorem"], entry.get("levels", 0),
+                   opened_names, opened_modules, background)
     for name in sorted(opened_names - found[1]):
         print(f"{entry['id']}: {name} is never reached, so opening it has no effect",
               file=sys.stderr)
@@ -416,6 +440,7 @@ def read_settings(path, library, facts):
         settings = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError) as error:
         raise DigestError(f"cannot read {path}: {error}") from None
+    background = Background(settings["background"])
     seen = set()
     for entry in settings["theorems"]:
         if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", entry["id"]):
@@ -423,9 +448,17 @@ def read_settings(path, library, facts):
         if entry["id"] in seen:
             raise DigestError(f"id {entry['id']!r} is used twice")
         seen.add(entry["id"])
-    names = set(settings["background"]) | {entry["theorem"] for entry in settings["theorems"]}
+        levels = entry.get("levels", 0)
+        if type(levels) is not int or levels < 0:
+            raise DigestError(f"{entry['id']}: levels must be 0 or a larger whole number")
+        hidden = [name for name in [entry["theorem"], *entry.get("open", [])]
+                  if name in background]
+        if hidden:
+            raise DigestError(f"{entry['id']}: background names cannot be opened: "
+                              + ", ".join(hidden))
+    names = background.names | {entry["theorem"] for entry in settings["theorems"]}
     for entry in settings["theorems"]:
-        names |= {name for name in entry["open"] if not library.has_module(name)}
+        names |= {name for name in entry.get("open", []) if not library.has_module(name)}
     facts.load(names)
     missing = sorted(name for name in names if facts[name] is None)
     if missing:
@@ -479,7 +512,7 @@ def main():
     if dictionary_path.is_file():
         old = json.loads(dictionary_path.read_text(encoding="utf-8"))["nodes"]
 
-    background = set(settings["background"])
+    background = Background(settings["background"])
     explored = [(entry, explore(library, facts, entry, background))
                 for entry in settings["theorems"]]
     facts.load({name for _, (modules, _, _) in explored for name in modules},
