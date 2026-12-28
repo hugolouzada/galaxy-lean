@@ -1,0 +1,6 @@
+{
+  "background": ["Nat", "Int", "Rat", "Real", "Complex"],
+  "theorems": [
+    {"id": "infinite-primes", "theorem": "Nat.exists_infinite_primes", "open": []}
+  ]
+}
