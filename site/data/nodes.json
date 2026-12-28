@@ -7,151 +7,151 @@
       "kind": "theorem",
       "module": "Mathlib.Algebra.Divisibility.Basic",
       "fingerprint": "69cd23720116",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "algebra",
+      "title": "Chaining divisibility, in general",
+      "notation": "a ∣ b and b ∣ c  ⇒  a ∣ c",
+      "explanation": "The same rule as for natural numbers, but for any system with an associative multiplication.",
+      "reviewed": true
     },
     "Irreducible": {
       "kind": "structure",
       "module": "Mathlib.Algebra.Group.Irreducible.Defs",
       "fingerprint": "9c2e7aa7d37e",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "algebra",
+      "title": "Irreducible element",
+      "notation": "p = a · b  ⇒  a or b is invertible",
+      "explanation": "An element that is not invertible and cannot be split into two factors that are both non-invertible. Among the natural numbers, only 1 is invertible, so the irreducible elements are the primes.",
+      "reviewed": true
     },
     "Irreducible.not_dvd_one": {
       "kind": "theorem",
       "module": "Mathlib.Algebra.Prime.Defs",
       "fingerprint": "e645a38a5583",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "algebra",
+      "title": "Irreducibles do not divide 1",
+      "notation": "p irreducible  ⇒  p ∤ 1",
+      "explanation": "Any divisor of 1 is invertible, and an irreducible element is not. This is the general form of the rule that no prime divides 1.",
+      "reviewed": true
     },
     "Nat.Prime": {
       "kind": "def",
       "module": "Mathlib.Data.Nat.Prime.Defs",
       "fingerprint": "f26aaf0e1a6f",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "Prime number",
+      "notation": "p is prime",
+      "explanation": "A natural number of at least 2 whose only divisors are 1 and itself. Lean defines it as a natural number that is irreducible, which covers the same numbers.",
+      "reviewed": true
     },
     "Nat.Prime.not_dvd_one": {
       "kind": "theorem",
       "module": "Mathlib.Data.Nat.Prime.Defs",
       "fingerprint": "90513b1693c5",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "No prime divides 1",
+      "notation": "p prime  ⇒  p ∤ 1",
+      "explanation": "The only divisor of 1 is 1, and 1 is not prime.",
+      "reviewed": true
     },
     "Nat.Prime.pos": {
       "kind": "theorem",
       "module": "Mathlib.Data.Nat.Prime.Defs",
       "fingerprint": "ec5e42477993",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "Primes are positive",
+      "notation": "p prime  ⇒  0 < p",
+      "explanation": "Zero is not prime, so every prime is greater than 0.",
+      "reviewed": true
     },
     "Nat.add_sub_cancel_left": {
       "kind": "theorem",
       "module": "Init.Data.Nat.Basic",
       "fingerprint": "08aa46e0f3b3",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "algebra",
+      "title": "Add, then subtract",
+      "notation": "(n + m) − n = m",
+      "explanation": "Subtracting what was just added gives back the other term.",
+      "reviewed": true
     },
     "Nat.dvd_add": {
       "kind": "theorem",
       "module": "Init.Data.Nat.Dvd",
       "fingerprint": "80a0cd8fee97",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "A common divisor divides the sum",
+      "notation": "a ∣ b and a ∣ c  ⇒  a ∣ b + c",
+      "explanation": "If a divides two numbers, it divides their sum.",
+      "reviewed": true
     },
     "Nat.dvd_add_iff_right": {
       "kind": "theorem",
       "module": "Init.Data.Nat.Dvd",
       "fingerprint": "7603a3da0cb8",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "Divisibility of a sum",
+      "notation": "k ∣ m  ⇒  (k ∣ n  ⇔  k ∣ m + n)",
+      "explanation": "If k divides one term of a sum, it divides the other term exactly when it divides the whole sum.",
+      "reviewed": true
     },
     "Nat.dvd_factorial": {
       "kind": "theorem",
       "module": "Mathlib.Data.Nat.Factorial.Basic",
       "fingerprint": "a29c4dd5779c",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "Numbers up to n divide n!",
+      "notation": "0 < m ≤ n  ⇒  m ∣ n!",
+      "explanation": "The factorial n! is the product of the numbers from 1 to n, so each of them divides it.",
+      "reviewed": true
     },
     "Nat.dvd_mul_right": {
       "kind": "theorem",
       "module": "Init.Data.Nat.Dvd",
       "fingerprint": "4e5564d857c7",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "A factor divides the product",
+      "notation": "a ∣ a · b",
+      "explanation": "A number divides each of its multiples.",
+      "reviewed": true
     },
     "Nat.dvd_trans": {
       "kind": "theorem",
       "module": "Init.Data.Nat.Dvd",
       "fingerprint": "75f309e51cf3",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "Chaining divisibility",
+      "notation": "a ∣ b and b ∣ c  ⇒  a ∣ c",
+      "explanation": "If a divides b, and b divides c, then a divides c. This version is only for natural numbers.",
+      "reviewed": true
     },
     "Nat.exists_infinite_primes": {
       "kind": "theorem",
       "module": "Mathlib.Data.Nat.Prime.Infinite",
       "fingerprint": "5a924751186d",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "Infinitely many primes",
+      "notation": "∀ n ∈ ℕ, ∃ p ≥ n, p is prime",
+      "explanation": "However far you count, there is a prime at least that large. The proof is Euclid's. Take p, the smallest factor of n! + 1. It is prime. If p were at most n, it would divide n!, and so also divide 1, which no prime does. So p is larger than n.",
+      "reviewed": true
     },
     "Nat.factorial_dvd_factorial": {
       "kind": "theorem",
       "module": "Mathlib.Data.Nat.Factorial.Basic",
       "fingerprint": "2cb7d39df323",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "Smaller factorials divide larger ones",
+      "notation": "m ≤ n  ⇒  m! ∣ n!",
+      "explanation": "The product for n! contains every factor of m!, followed by the numbers from m + 1 to n.",
+      "reviewed": true
     },
     "Nat.factorial_pos": {
       "kind": "theorem",
       "module": "Mathlib.Data.Nat.Factorial.Basic",
       "fingerprint": "21c14199ddb4",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "Factorials are positive",
+      "notation": "0 < n!",
+      "explanation": "Every factorial is a product of positive numbers. For n = 0 it is 1.",
+      "reviewed": true
     },
     "Nat.lt_add_one": {
       "kind": "theorem",
@@ -167,31 +167,31 @@
       "kind": "def",
       "module": "Mathlib.Data.Nat.Prime.Defs",
       "fingerprint": "59233795d0d8",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "Smallest factor",
+      "notation": "minFac(n)",
+      "explanation": "The smallest prime factor of n, for any n other than 1. For example, minFac(15) = 3. By convention, minFac(1) = 1.",
+      "reviewed": true
     },
     "Nat.minFacAux": {
       "kind": "def",
       "module": "Mathlib.Data.Nat.Prime.Defs",
       "fingerprint": "8b4901e6b750",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "Search for the smallest factor",
+      "notation": "try k, k + 2, k + 4, …",
+      "explanation": "The search behind minFac. It tries k, then k + 2, and so on. It stops at the first number that divides n, or returns n itself once k² is larger than n. The even case is handled before the search starts.",
+      "reviewed": true
     },
     "Nat.minFac_dvd": {
       "kind": "theorem",
       "module": "Mathlib.Data.Nat.Prime.Defs",
       "fingerprint": "0cc832475a04",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "The smallest factor is a factor",
+      "notation": "minFac(n) ∣ n",
+      "explanation": "The number that minFac returns does divide n.",
+      "reviewed": true
     },
     "Nat.minFac_one": {
       "kind": "theorem",
@@ -207,111 +207,111 @@
       "kind": "theorem",
       "module": "Mathlib.Data.Nat.Prime.Defs",
       "fingerprint": "a26e96b57f66",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "The smallest factor is positive",
+      "notation": "0 < minFac(n)",
+      "explanation": "This holds for every n, including 0 and 1.",
+      "reviewed": true
     },
     "Nat.minFac_prime": {
       "kind": "theorem",
       "module": "Mathlib.Data.Nat.Prime.Defs",
       "fingerprint": "99efbc9d64ae",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "The smallest factor is prime",
+      "notation": "n ≠ 1  ⇒  minFac(n) is prime",
+      "explanation": "If the smallest factor above 1 could be split further, its parts would be even smaller factors of n. So it must be prime.",
+      "reviewed": true
     },
     "Nat.mul_pos": {
       "kind": "theorem",
       "module": "Init.Prelude",
       "fingerprint": "8b6f604f45d2",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "order",
+      "title": "Products of positives are positive",
+      "notation": "0 < n and 0 < m  ⇒  0 < n · m",
+      "explanation": "If two natural numbers are positive, so is their product.",
+      "reviewed": true
     },
     "Nat.mul_sub_left_distrib": {
       "kind": "theorem",
       "module": "Init.Data.Nat.Basic",
       "fingerprint": "347605b1d19e",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "algebra",
+      "title": "Multiplying out a difference",
+      "notation": "n · (m − k) = n · m − n · k",
+      "explanation": "Multiplication distributes over subtraction. In the natural numbers, m − k counts as 0 when k is larger than m, and the rule still holds.",
+      "reviewed": true
     },
     "Nat.prime_def_lt'": {
       "kind": "theorem",
       "module": "Mathlib.Data.Nat.Prime.Defs",
       "fingerprint": "441f5af2628b",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "number-theory",
+      "title": "Prime, by checking smaller numbers",
+      "notation": "p prime  ⇔  p ≥ 2 and m ∤ p for all 2 ≤ m < p",
+      "explanation": "A number of at least 2 is prime exactly when no smaller number from 2 upwards divides it.",
+      "reviewed": true
     },
     "Nat.succ": {
       "kind": "constructor",
       "module": "Init.Prelude",
       "fingerprint": "c9ff0731ae0c",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "algebra",
+      "title": "The next number",
+      "notation": "n ↦ n + 1",
+      "explanation": "Lean builds the natural numbers from 0 and this step to the next number.",
+      "reviewed": true
     },
     "Nat.succ_le_succ": {
       "kind": "theorem",
       "module": "Init.Prelude",
       "fingerprint": "fe62563c0b25",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "order",
+      "title": "Adding 1 keeps order",
+      "notation": "n ≤ m  ⇒  n + 1 ≤ m + 1",
+      "explanation": "An inequality still holds after adding 1 to both sides.",
+      "reviewed": true
     },
     "Nat.succ_lt_succ": {
       "kind": "theorem",
       "module": "Init.Data.Nat.Basic",
       "fingerprint": "ea229f4b948e",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "order",
+      "title": "Adding 1 keeps strict order",
+      "notation": "n < m  ⇒  n + 1 < m + 1",
+      "explanation": "A strict inequality still holds after adding 1 to both sides.",
+      "reviewed": true
     },
     "Nat.succ_pos": {
       "kind": "theorem",
       "module": "Init.Prelude",
       "fingerprint": "420df0b65f63",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "order",
+      "title": "The next number is positive",
+      "notation": "0 < n + 1",
+      "explanation": "A natural number plus 1 is never 0.",
+      "reviewed": true
     },
     "Nat.zero_lt_one": {
       "kind": "theorem",
       "module": "Init.Data.Nat.Basic",
       "fingerprint": "b43f99f19a31",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "order",
+      "title": "Zero is less than one",
+      "notation": "0 < 1",
+      "explanation": "A basic fact that Lean needs stated, like any other.",
+      "reviewed": true
     },
     "_private.Mathlib.Data.Nat.Prime.Defs.0.Nat.minFac_has_prop": {
       "kind": "theorem",
       "module": "Mathlib.Data.Nat.Prime.Defs",
       "fingerprint": "d9a1a846d600",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false,
+      "area": "number-theory",
+      "title": "What the smallest factor satisfies",
+      "notation": "n ≠ 1, k = minFac(n)  ⇒  k ≥ 2, k ∣ n, and k ≤ m for every factor m ≥ 2 of n",
+      "explanation": "The search really finds the smallest factor: the result is at least 2, divides n, and is no larger than any other factor from 2 upwards.",
+      "reviewed": true,
       "label": "Nat.minFac_has_prop"
     },
     "congr": {
@@ -358,21 +358,21 @@
       "kind": "theorem",
       "module": "Mathlib.Order.Defs.LinearOrder",
       "fingerprint": "fb17ecbc6863",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "order",
+      "title": "Not below means above",
+      "notation": "¬(a ≤ b)  ⇒  b ≤ a",
+      "explanation": "In a linear order any two elements can be compared, so if one direction fails, the other holds.",
+      "reviewed": true
     },
     "le_total": {
       "kind": "theorem",
       "module": "Mathlib.Order.Defs.LinearOrder",
       "fingerprint": "aac3140195e5",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "order",
+      "title": "Any two can be compared",
+      "notation": "a ≤ b or b ≤ a",
+      "explanation": "This is what makes an order linear. It holds for the natural numbers and the real numbers, but not for sets ordered by inclusion.",
+      "reviewed": true
     },
     "lt_irrefl": {
       "kind": "theorem",
@@ -388,21 +388,21 @@
       "kind": "theorem",
       "module": "Mathlib.Order.Defs.PartialOrder",
       "fingerprint": "04cc3ef02509",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "order",
+      "title": "Greater means different",
+      "notation": "a > b  ⇒  a ≠ b",
+      "explanation": "If one element is strictly greater than another, they cannot be equal.",
+      "reviewed": true
     },
     "ne_of_lt": {
       "kind": "theorem",
       "module": "Mathlib.Order.Defs.PartialOrder",
       "fingerprint": "24d284bee9f6",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "order",
+      "title": "Less means different",
+      "notation": "a < b  ⇒  a ≠ b",
+      "explanation": "If one element is strictly less than another, they cannot be equal.",
+      "reviewed": true
     },
     "noConfusion_of_Nat": {
       "kind": "theorem",
@@ -418,11 +418,11 @@
       "kind": "theorem",
       "module": "Mathlib.Order.Defs.PartialOrder",
       "fingerprint": "3a8a51ef0d01",
-      "area": "",
-      "title": "",
-      "notation": "",
-      "explanation": "",
-      "reviewed": false
+      "area": "order",
+      "title": "Less than rules out the reverse",
+      "notation": "a < b  ⇒  ¬(b ≤ a)",
+      "explanation": "If a is strictly less than b, then b cannot be less than or equal to a.",
+      "reviewed": true
     },
     "of_eq_true": {
       "kind": "theorem",
