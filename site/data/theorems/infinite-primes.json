@@ -1,0 +1,548 @@
+{
+  "format": 1,
+  "id": "infinite-primes",
+  "theorem": "Nat.exists_infinite_primes",
+  "nodes": [
+    {
+      "name": "Dvd.dvd.trans",
+      "depth": 3,
+      "opened": false
+    },
+    {
+      "name": "Irreducible",
+      "depth": 4,
+      "opened": false
+    },
+    {
+      "name": "Irreducible.not_dvd_one",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "Nat.Prime",
+      "depth": 3,
+      "opened": true
+    },
+    {
+      "name": "Nat.Prime.not_dvd_one",
+      "depth": 1,
+      "opened": true
+    },
+    {
+      "name": "Nat.Prime.pos",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "Nat.add_sub_cancel_left",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "Nat.dvd_add",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "Nat.dvd_add_iff_right",
+      "depth": 1,
+      "opened": true
+    },
+    {
+      "name": "Nat.dvd_factorial",
+      "depth": 1,
+      "opened": true
+    },
+    {
+      "name": "Nat.dvd_mul_right",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "Nat.dvd_trans",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "Nat.exists_infinite_primes",
+      "depth": 0,
+      "opened": true
+    },
+    {
+      "name": "Nat.factorial_dvd_factorial",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "Nat.factorial_pos",
+      "depth": 1,
+      "opened": true
+    },
+    {
+      "name": "Nat.lt_add_one",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "Nat.minFac",
+      "depth": 3,
+      "opened": true
+    },
+    {
+      "name": "Nat.minFacAux",
+      "depth": 4,
+      "opened": false
+    },
+    {
+      "name": "Nat.minFac_dvd",
+      "depth": 1,
+      "opened": true
+    },
+    {
+      "name": "Nat.minFac_one",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "Nat.minFac_pos",
+      "depth": 1,
+      "opened": true
+    },
+    {
+      "name": "Nat.minFac_prime",
+      "depth": 2,
+      "opened": true
+    },
+    {
+      "name": "Nat.mul_pos",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "Nat.mul_sub_left_distrib",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "Nat.prime_def_lt'",
+      "depth": 3,
+      "opened": false
+    },
+    {
+      "name": "Nat.succ",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "Nat.succ_le_succ",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "Nat.succ_lt_succ",
+      "depth": 1,
+      "opened": true
+    },
+    {
+      "name": "Nat.succ_pos",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "Nat.zero_lt_one",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "_private.Mathlib.Data.Nat.Prime.Defs.0.Nat.minFac_has_prop",
+      "depth": 3,
+      "opened": false
+    },
+    {
+      "name": "congr",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "dvd_refl",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "eq_of_heq",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "eq_true",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "le_of_not_ge",
+      "depth": 1,
+      "opened": true
+    },
+    {
+      "name": "le_total",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "lt_irrefl",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "ne_of_gt",
+      "depth": 1,
+      "opened": true
+    },
+    {
+      "name": "ne_of_lt",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "noConfusion_of_Nat",
+      "depth": 2,
+      "opened": false
+    },
+    {
+      "name": "not_le_of_gt",
+      "depth": 3,
+      "opened": false
+    },
+    {
+      "name": "of_eq_true",
+      "depth": 2,
+      "opened": false
+    }
+  ],
+  "links": [
+    {
+      "from": "Nat.Prime",
+      "to": "Irreducible",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.Prime.not_dvd_one",
+      "to": "Irreducible.not_dvd_one",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.Prime.not_dvd_one",
+      "to": "Nat.Prime",
+      "in": "statement",
+      "via": "written"
+    },
+    {
+      "from": "Nat.dvd_add_iff_right",
+      "to": "Nat.add_sub_cancel_left",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.dvd_add_iff_right",
+      "to": "Nat.dvd_add",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.dvd_add_iff_right",
+      "to": "Nat.mul_sub_left_distrib",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.dvd_add_iff_right",
+      "to": "eq_of_heq",
+      "in": "proof",
+      "via": "tactic"
+    },
+    {
+      "from": "Nat.dvd_factorial",
+      "to": "Nat.dvd_mul_right",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.dvd_factorial",
+      "to": "Nat.dvd_trans",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.dvd_factorial",
+      "to": "Nat.factorial_dvd_factorial",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.dvd_factorial",
+      "to": "Nat.succ",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.dvd_factorial",
+      "to": "noConfusion_of_Nat",
+      "in": "proof",
+      "via": "tactic"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.Prime",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.Prime.not_dvd_one",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.dvd_add_iff_right",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.dvd_factorial",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.factorial_pos",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.minFac",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.minFac_dvd",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.minFac_pos",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.minFac_prime",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "Nat.succ_lt_succ",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "le_of_not_ge",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.exists_infinite_primes",
+      "to": "ne_of_gt",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.factorial_pos",
+      "to": "Nat.mul_pos",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.factorial_pos",
+      "to": "Nat.succ",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.factorial_pos",
+      "to": "Nat.succ_pos",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.factorial_pos",
+      "to": "Nat.zero_lt_one",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.minFac",
+      "to": "Nat.minFacAux",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.minFac_dvd",
+      "to": "Nat.minFac",
+      "in": "statement",
+      "via": "written"
+    },
+    {
+      "from": "Nat.minFac_dvd",
+      "to": "Nat.minFac_one",
+      "in": "proof",
+      "via": "tactic"
+    },
+    {
+      "from": "Nat.minFac_dvd",
+      "to": "_private.Mathlib.Data.Nat.Prime.Defs.0.Nat.minFac_has_prop",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.minFac_dvd",
+      "to": "congr",
+      "in": "proof",
+      "via": "tactic"
+    },
+    {
+      "from": "Nat.minFac_dvd",
+      "to": "dvd_refl",
+      "in": "proof",
+      "via": "tactic"
+    },
+    {
+      "from": "Nat.minFac_dvd",
+      "to": "eq_true",
+      "in": "proof",
+      "via": "tactic"
+    },
+    {
+      "from": "Nat.minFac_dvd",
+      "to": "of_eq_true",
+      "in": "proof",
+      "via": "tactic"
+    },
+    {
+      "from": "Nat.minFac_pos",
+      "to": "Nat.Prime.pos",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.minFac_pos",
+      "to": "Nat.lt_add_one",
+      "in": "proof",
+      "via": "tactic"
+    },
+    {
+      "from": "Nat.minFac_pos",
+      "to": "Nat.minFac",
+      "in": "statement",
+      "via": "written"
+    },
+    {
+      "from": "Nat.minFac_pos",
+      "to": "Nat.minFac_one",
+      "in": "proof",
+      "via": "tactic"
+    },
+    {
+      "from": "Nat.minFac_pos",
+      "to": "Nat.minFac_prime",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.minFac_pos",
+      "to": "eq_true",
+      "in": "proof",
+      "via": "tactic"
+    },
+    {
+      "from": "Nat.minFac_pos",
+      "to": "of_eq_true",
+      "in": "proof",
+      "via": "tactic"
+    },
+    {
+      "from": "Nat.minFac_prime",
+      "to": "Dvd.dvd.trans",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.minFac_prime",
+      "to": "Nat.Prime",
+      "in": "statement",
+      "via": "written"
+    },
+    {
+      "from": "Nat.minFac_prime",
+      "to": "Nat.minFac",
+      "in": "statement",
+      "via": "written"
+    },
+    {
+      "from": "Nat.minFac_prime",
+      "to": "Nat.prime_def_lt'",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.minFac_prime",
+      "to": "_private.Mathlib.Data.Nat.Prime.Defs.0.Nat.minFac_has_prop",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.minFac_prime",
+      "to": "not_le_of_gt",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "Nat.succ_lt_succ",
+      "to": "Nat.succ",
+      "in": "statement",
+      "via": "written"
+    },
+    {
+      "from": "Nat.succ_lt_succ",
+      "to": "Nat.succ_le_succ",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "le_of_not_ge",
+      "to": "le_total",
+      "in": "proof",
+      "via": "written"
+    },
+    {
+      "from": "ne_of_gt",
+      "to": "lt_irrefl",
+      "in": "proof",
+      "via": "tactic"
+    },
+    {
+      "from": "ne_of_gt",
+      "to": "ne_of_lt",
+      "in": "proof",
+      "via": "written"
+    }
+  ]
+}

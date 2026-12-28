@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lean proofs as a night sky</title>
+<meta name="description" content="Lean proofs drawn as star maps. Each star is a name written in the proof, and each line shows which result rests on which.">
+<meta name="claude:search" content="A still star map of mathematical proofs written in Lean. The theorem is at the centre, every other star is a lemma or definition named in the proof, and lines show which rests on which. Point at a star to light its neighbours, click to read it, drag to pan and scroll to zoom. Black background, muted colours. Also known as a proof dependency graph.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="home" hidden>
+  <h1>Lean proofs as a night sky</h1>
+  <p class="lead">Lean is a language for proofs that a computer can check. Here, each proof is a map: the theorem is at the centre, every star is a name written in the proof, and every line leads to a result it rests on.</p>
+  <div id="list"></div>
+</main>
+<div id="map" hidden>
+  <div id="stage">
+    <canvas id="sky" role="img" aria-label="Star map of the proof. Use the Find a star menu to explore it by keyboard."></canvas>
+    <header><a href="#home">All proofs</a><h1 id="title"></h1><p id="count"></p></header>
+    <div id="tools">
+      <select id="find" aria-label="Find a star"></select>
+      <button class="sq" id="in" aria-label="Zoom in">+</button>
+      <button class="sq" id="out" aria-label="Zoom out">−</button>
+      <button id="reset">Reset</button>
+    </div>
+  </div>
+  <ul id="key" aria-label="Colours by area of maths"></ul>
+  <aside>
+    <div aria-live="polite">
+      <div id="kind"><i></i><span></span></div>
+      <h2 id="name"></h2>
+      <p id="math"></p>
+      <p id="say"></p>
+      <p id="lean"><span>Lean name</span><b></b></p>
+    </div>
+    <div id="downs"><h3>Rests on</h3><div class="links"></div></div>
+    <div id="ups"><h3>Used by</h3><div class="links"></div></div>
+    <div id="note">
+      <p>The names and links were extracted from <a href="https://github.com/leanprover-community/mathlib4">Mathlib</a>, Lean's maths library, version <span id="version"></span>.</p>
+      <p>The map opens the results named in the proof, and stops there. It leaves out plain logic, such as “and” and “if and only if”. Some steps have no star, because Lean's automatic tactics found them without naming a result.</p>
+    </div>
+  </aside>
+</div>
+<p id="error" hidden></p>
+<script src="app.js"></script>
+</body>
+</html>
